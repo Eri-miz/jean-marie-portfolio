@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Jean Marie B. Tindoc through the portfolio contact form.">
+  <title>Contact | Jean Marie B. Tindoc</title>
+  <link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header"><a class="brand" href="index.html" aria-label="Home">JM<span>.</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button><nav class="site-nav" id="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="gallery.html">Projects</a><a href="contact.html" aria-current="page">Contact</a></nav><button class="theme-toggle" type="button" aria-pressed="false">Dark mode</button></header>
+  <main>
+    <section class="page-wrap page-hero"><p class="eyebrow">SAY HELLO</p><h1>Let’s start a<br><span>conversation.</span></h1><p class="lead">Have a question or an idea to share? Use this form to try the contact interaction.</p></section>
+    <section class="page-wrap contact-layout" aria-labelledby="contact-title"><div class="contact-copy"><p class="eyebrow">CONTACT FORM</p><h2 id="contact-title">Send a message</h2><p>This is a front-end class project. The form checks the fields in your browser and shows a confirmation message; it does not send or store your information.</p><p class="contact-detail">Jean Marie B. Tindoc<br>Student portfolio · 2026</p></div>
+      <form class="contact-form" id="contact-form" novalidate>
+        <label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80" placeholder="e.g. Alex Santos">
+        <label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+        <label for="message">Your message</label><textarea id="message" name="message" rows="5" required minlength="5" maxlength="1000" placeholder="Write a short message"></textarea>
+        <button class="button button-primary" type="submit">Send message <span aria-hidden="true">→</span></button><p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="page-wrap footer-inner"><p>© 2026 Jean Marie B. Tindoc</p><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
